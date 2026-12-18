@@ -1,0 +1,17 @@
+{{Infobox player
+|id=
+|image=
+|name=
+|romanized_name=
+|country=
+|birth_date=
+|status=
+|team=
+|years_active=
+|years_active_manager=
+|fanclub=
+|twitter=
+|facebook=
+|twitch=
+|team_history=
+}}
