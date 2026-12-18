@@ -1,0 +1,12 @@
+{{FileInfo
+|featured=
+|description=
+|game=
+|event=
+|date=
+|license=permission
+|author=
+|copyright=
+|note=
+|source=
+}}
